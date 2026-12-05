@@ -51,7 +51,7 @@ const toc = [
 <section class="guide-section" id="server">
 <h2>Your own server</h2>
 <p>The apps get and send your work through the Embodent server that you run yourself, on the same network as your phone or at an address that you choose. You pair the app with your server by scanning a QR code that your server shows.</p>
-<p>If your server asks you to sign in, the app opens your server’s sign-in page. The sign-in goes to your server, not to us.</p>
+<p>If your server asks you to sign in, the app opens your server’s sign-in page in a secure browser window. Your server can ask you to sign in with GitHub; see <a href="#other-services">Other services</a>. Your server then gives the app a sign-in token. We never see your password or your token.</p>
 <p>Your server is yours to run. What it stores, and which AI model providers it sends data to, depends on how you set it up and on the terms of those providers. The apps do not send data to AI providers themselves.</p>
 </section>
 <section class="guide-section" id="data">
@@ -75,7 +75,8 @@ const toc = [
 </section>
 <section class="guide-section" id="files">
 <h2>Photos and files</h2>
-<p>The apps read a photo or file only when you pick it. The app sends it only to your own server, and only when you choose to attach it.</p>
+<p>The apps read a photo or file only when you pick it. When you attach it, the app sends it only to your own server.</p>
+<p>You can also tap Share on an attachment. The app then gives that file to the app or place that you choose, and the terms of that app apply. The apps never share files on their own.</p>
 </section>
 <section class="guide-section" id="notifications">
 <h2>Notifications</h2>
@@ -92,8 +93,13 @@ const toc = [
 <p>When you dictate on Android, your phone’s own speech-recognition service turns speech into text, as described under <a href="#microphone">Microphone and dictation</a>.</p>
 <h3>Speech models from Apple (iPhone)</h3>
 <p>The first time you dictate in a language, your iPhone may download a speech model from Apple. Your audio stays on the phone.</p>
+<h3>Sign in with GitHub (Android and iPhone)</h3>
+<p>If your server uses GitHub sign-in, the app opens it in a secure browser window. GitHub receives your sign-in details. We do not receive them.</p>
 <h3>GitHub profile pictures (iPhone)</h3>
-<p>If a person on your server has a GitHub username, the iPhone app loads that person’s profile picture straight from GitHub. GitHub receives that request, including the username and your network address. Read the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a> to learn more.</p>
+<p>If a person on your server has a GitHub username, the iPhone app loads that person’s profile picture straight from GitHub. GitHub receives that request, including the username and your network address.</p>
+<p>For GitHub sign-in and profile pictures, read the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a> to learn more.</p>
+<h3>Files you share</h3>
+<p>If you tap Share on an attachment, the file goes to the app or place that you choose, as described under <a href="#files">Photos and files</a>.</p>
 <h3>Links you open</h3>
 <p>If you tap a link to another website, it opens in your browser, and that website’s own privacy policy applies.</p>
 </section>
