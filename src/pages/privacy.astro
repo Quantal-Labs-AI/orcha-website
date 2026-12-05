@@ -1,0 +1,128 @@
+---
+import Base from '../layouts/Base.astro';
+import GuideIndex from '../components/GuideIndex.astro';
+const EFFECTIVE_DATE = 'December 4, 2026';
+const CONTACT_EMAIL = 'info@quantallabs.ai';
+const toc = [
+  ["who", "Who we are"],
+  ["apps", "The apps"],
+  ["account", "No account with us"],
+  ["server", "Your own server"],
+  ["data", "Where your data stays"],
+  ["camera", "Camera"],
+  ["microphone", "Microphone and dictation"],
+  ["files", "Photos and files"],
+  ["notifications", "Notifications"],
+  ["other-services", "Other services"],
+  ["no-ads", "No ads, analytics or selling"],
+  ["children", "Children"],
+  ["changes", "Changes to this policy"],
+  ["contact", "Contact"],
+];
+---
+<Base title="Privacy policy — Embodent" description="How the Embodent mobile apps for Android and iPhone handle your data: your work goes to the server you run, and we collect nothing.">
+<div class="wrap guide-header">
+<h1>Privacy policy</h1>
+<p class="intro">This policy covers the Embodent mobile apps for Android and iPhone. In short: your tasks, messages and agent data go to the Embodent server that you run yourself, not to us. We do not collect, see or store your data. A few features contact other companies directly; we list them under <a href="#other-services">Other services</a>.</p>
+<p class="small" style="margin-top:16px;color:var(--muted)">Effective date: {EFFECTIVE_DATE}</p>
+<details class="toc-mobile">
+<summary>On this page</summary>
+<GuideIndex links={toc} />
+</details>
+</div>
+<div class="wrap guide-grid">
+<aside class="toc" aria-label="On this page">
+<strong>Privacy policy</strong>
+<GuideIndex links={toc} />
+</aside>
+<article class="guide-content">
+<section class="guide-section" id="who">
+<h2>Who we are</h2>
+<p>Quantal Labs publishes the Embodent mobile apps. In this policy, “we” and “us” mean Quantal Labs.</p>
+</section>
+<section class="guide-section" id="apps">
+<h2>The apps</h2>
+<p>This policy applies to the Embodent app for Android and the Embodent app for iPhone. The apps let you follow and direct the AI agents that run on your own Embodent (formerly Orcha) server: you can read tasks, messages and agent updates, and reply to them.</p>
+</section>
+<section class="guide-section" id="account">
+<h2>No account with us</h2>
+<p>You do not create an account with us to use the apps. We do not ask for your name, email address or phone number.</p>
+</section>
+<section class="guide-section" id="server">
+<h2>Your own server</h2>
+<p>The apps get and send your work through the Embodent server that you run yourself, on the same network as your phone or at an address that you choose. You pair the app with your server by scanning a QR code that your server shows.</p>
+<p>If your server asks you to sign in, the app opens your server’s sign-in page in a secure browser window. Your server can ask you to sign in with GitHub; see <a href="#other-services">Other services</a>. Your server then gives the app a sign-in token. We never see your password or your token.</p>
+<p>Your server is yours to run. What it stores, and which AI model providers it sends data to, depends on how you set it up and on the terms of those providers. The apps do not send data to AI providers themselves.</p>
+</section>
+<section class="guide-section" id="data">
+<h2>Where your data stays</h2>
+<p>Your tasks, messages and agent data travel between your phone and your own server. They do not pass through our systems, and we cannot read them.</p>
+<p>The app keeps a few things on your phone so that it works: the address of your server, the sign-in token from your server, and small settings such as your recent searches. On Android, the app leaves the server address and sign-in token out of device backups.</p>
+<p>Because we never receive your data, we have nothing to look at, export or delete. You control your data on your own server.</p>
+</section>
+<section class="guide-section" id="camera">
+<h2>Camera</h2>
+<p>The apps use the camera only to scan the pairing QR code from your server. The phone reads the code on the device. The apps do not store camera images and do not send them anywhere.</p>
+</section>
+<section class="guide-section" id="microphone">
+<h2>Microphone and dictation</h2>
+<p>Dictation is optional. You can always type instead.</p>
+<ul>
+<li><strong>iPhone:</strong> the app uses the microphone only while you dictate a message. Your speech is turned into text on the phone. The audio does not leave your phone. The first time you dictate in a language, the phone may download a speech model from Apple.</li>
+<li><strong>Android:</strong> the app does not have microphone permission. When you tap the microphone, Android’s own speech-recognition service turns your speech into text. That service comes from your phone maker or Google, and their privacy terms apply to it. The app receives only the text.</li>
+</ul>
+<p>The text appears in the message box, so you can check it before you send it to your server.</p>
+</section>
+<section class="guide-section" id="files">
+<h2>Photos and files</h2>
+<p>The apps read a photo or file only when you pick it. When you attach it, the app sends it only to your own server.</p>
+<p>You can also tap Share on an attachment. The app then gives that file to the app or place that you choose, and the terms of that app apply. The apps never share files on their own.</p>
+</section>
+<section class="guide-section" id="notifications">
+<h2>Notifications</h2>
+<p>The apps do not use a push notification service. Any alerts are made on your phone from data the app gets from your server.</p>
+</section>
+<section class="guide-section" id="other-services">
+<h2>Other services</h2>
+<p>Apart from your own server, the apps use other companies’ services only in the cases below. We do not receive any of this data.</p>
+<h3>Google ML Kit (Android)</h3>
+<p>To read the pairing QR code, the Android app uses Google ML Kit, which runs on the phone. ML Kit does not send camera images to Google.</p>
+<p>ML Kit sends Google diagnostics and usage statistics about how it runs, such as device information (maker, model and Android version), the app name and version, an identifier for this installation of the app, performance data, scanner settings, input size and error codes. Google uses this data to maintain and improve ML Kit. To learn more, read <a href="https://developers.google.com/ml-kit/android-data-disclosure">Google’s ML Kit data disclosure</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+<p>The iPhone app does not use ML Kit. It reads the QR code with Apple’s built-in tools on the phone and contains no third-party code.</p>
+<h3>Speech recognition (Android)</h3>
+<p>When you dictate on Android, your phone’s own speech-recognition service turns speech into text, as described under <a href="#microphone">Microphone and dictation</a>.</p>
+<h3>Speech models from Apple (iPhone)</h3>
+<p>The first time you dictate in a language, your iPhone may download a speech model from Apple. Your audio stays on the phone.</p>
+<h3>Sign in with GitHub (Android and iPhone)</h3>
+<p>If your server uses GitHub sign-in, the app opens it in a secure browser window. GitHub receives your sign-in details. We do not receive them.</p>
+<h3>GitHub profile pictures (iPhone)</h3>
+<p>If a person on your server has a GitHub username, the iPhone app loads that person’s profile picture straight from GitHub. GitHub receives that request, including the username and your network address.</p>
+<p>For GitHub sign-in and profile pictures, read the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a> to learn more.</p>
+<h3>Files you share</h3>
+<p>If you tap Share on an attachment, the file goes to the app or place that you choose, as described under <a href="#files">Photos and files</a>.</p>
+<h3>Links you open</h3>
+<p>If you tap a link to another website, it opens in your browser, and that website’s own privacy policy applies.</p>
+</section>
+<section class="guide-section" id="no-ads">
+<h2>No ads, analytics or selling</h2>
+<ul>
+<li>The apps show no ads.</li>
+<li>We have not added any analytics or tracking code of our own, and we receive no usage data from the apps. Google ML Kit on Android collects its own usage statistics, as described under <a href="#other-services">Other services</a>.</li>
+<li>We do not sell your data or share it with third parties. We never receive it.</li>
+</ul>
+</section>
+<section class="guide-section" id="children">
+<h2>Children</h2>
+<p>The apps are tools for people who run their own Embodent server. They are not made for children under 13, and we do not knowingly collect any data from children. We do not collect data from anyone.</p>
+</section>
+<section class="guide-section" id="changes">
+<h2>Changes to this policy</h2>
+<p>If we change this policy, we will update this page and the effective date at the top.</p>
+</section>
+<section class="guide-section" id="contact">
+<h2>Contact</h2>
+<p>Questions about this policy or the apps? Email Quantal Labs at <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.</p>
+</section>
+</article>
+</div>
+</Base>
