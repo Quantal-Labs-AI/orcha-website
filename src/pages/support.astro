@@ -36,7 +36,8 @@ const toc = [
 <h2>What you need</h2>
 <ul>
 <li>Embodent running on your computer or server.</li>
-<li>Your phone on the same Wi-Fi as that computer, or on a private network such as Tailscale.</li>
+<li>For a computer at home or at work: your phone on the same Wi-Fi as that computer, or on a private network such as Tailscale.</li>
+<li>For a cloud server: any network. The phone only needs to be online.</li>
 <li><strong>iPhone:</strong> iOS 17 or later.</li>
 <li><strong>Android:</strong> Android 8.0 or later.</li>
 </ul>
@@ -47,6 +48,7 @@ const toc = [
 <li>On the computer, open Embodent and go to <strong>Settings → Devices and pairing → Pair phone</strong>. Embodent shows a QR code.</li>
 <li>In the app, tap <strong>Add your Embodent</strong> and scan the QR code. Scanning fills in the details for you.</li>
 </ol>
+<p>Already connected to one Embodent? Tap <strong>+</strong> at the top right of the <strong>Projects</strong> screen to scan another QR code.</p>
 <p>Without the camera, tap <strong>Enter address manually</strong> instead.</p>
 <ul>
 <li><strong>A computer at home or at work:</strong> type its address with the port, for example <code>192.168.1.24:8001</code>. Leave the access token empty.</li>
@@ -69,11 +71,16 @@ const toc = [
 <li><strong>iPhone:</strong> Embodent has Local Network access. Turn it on in the iPhone Settings app under <strong>Privacy &amp; Security → Local Network</strong>.</li>
 </ul>
 <h3>The computer got a new network address</h3>
-<p>This can happen after a restart or on another Wi-Fi. Open <strong>Pair phone</strong> on the computer again, and scan the new QR code.</p>
+<p>This can happen after a restart or on another Wi-Fi. Open <strong>Pair phone</strong> on the computer again. In the app, tap <strong>+</strong> on the <strong>Projects</strong> screen and scan the new QR code. The app updates the Embodent you already have. You do not need to disconnect it first.</p>
 <h3>Cloud server: the access token changed, or your sign-in ended</h3>
-<p>Open <strong>Settings</strong> in the app. Update the access token, or sign in again with GitHub.</p>
+<p>To update the access token, open <strong>Settings → Devices and pairing → Access token</strong> in the app.</p>
+<p>To sign in with GitHub again:</p>
+<ul>
+<li><strong>iPhone:</strong> tap <strong>+</strong> on the <strong>Projects</strong> screen and scan the Pair phone QR code again, or type the address. Then tap <strong>Sign in with GitHub</strong>.</li>
+<li><strong>Android:</strong> open <strong>Settings → Devices and pairing → Access token</strong> and tap <strong>Sign in again</strong>.</li>
+</ul>
 <h3>The camera does not open</h3>
-<p>Allow camera access for Embodent in your phone's settings. Or tap <strong>Enter address manually</strong> and type the address.</p>
+<p>Allow camera access for Embodent in your phone's settings. Or type the address instead, as described under <a href="#connect">How to connect</a>.</p>
 </section>
 <section class="guide-section" id="privacy">
 <h2>Privacy</h2>
