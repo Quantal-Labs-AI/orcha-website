@@ -1,0 +1,89 @@
+---
+import Base from '../layouts/Base.astro';
+import GuideIndex from '../components/GuideIndex.astro';
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+const CONTACT_EMAIL = 'info@quantallabs.ai';
+const toc = [
+  ["about", "What the app is"],
+  ["needs", "What you need"],
+  ["connect", "How to connect"],
+  ["problems", "Common problems"],
+  ["privacy", "Privacy"],
+  ["contact", "Contact"],
+];
+---
+<Base title="Support — Embodent mobile apps" description="Help for the Embodent apps for iPhone and Android: what you need, how to connect to your own Embodent, common connection problems and how to contact us.">
+<div class="wrap guide-header">
+<h1>Support</h1>
+<p class="intro">Help for the Embodent app for iPhone and the Embodent app for Android. Both apps connect in the same way. If this page does not answer your question, <a href="#contact">email us</a>.</p>
+<details class="toc-mobile">
+<summary>On this page</summary>
+<GuideIndex links={toc} />
+</details>
+</div>
+<div class="wrap guide-grid">
+<aside class="toc" aria-label="On this page">
+<strong>Support</strong>
+<GuideIndex links={toc} />
+</aside>
+<article class="guide-content">
+<section class="guide-section" id="about">
+<h2>What the app is</h2>
+<p>The Embodent app is a remote for Embodent that runs on your own computer or server. With it, you can follow and direct your AI agents from your phone: you can read tasks, messages and agent updates, and reply to them.</p>
+<p>You do not need an account with us. The app shows no content until you connect it to your own Embodent.</p>
+</section>
+<section class="guide-section" id="needs">
+<h2>What you need</h2>
+<ul>
+<li>Embodent running on your computer or server.</li>
+<li>Your phone on the same Wi-Fi as that computer, or on a private network such as Tailscale.</li>
+<li><strong>iPhone:</strong> iOS 17 or later.</li>
+<li><strong>Android:</strong> Android 8.0 or later.</li>
+</ul>
+</section>
+<section class="guide-section" id="connect">
+<h2>How to connect</h2>
+<ol>
+<li>On the computer, open Embodent and go to <strong>Settings → Devices and pairing → Pair phone</strong>. Embodent shows a QR code.</li>
+<li>In the app, tap <strong>Add your Embodent</strong> and scan the QR code. Scanning fills in the details for you.</li>
+</ol>
+<p>Without the camera, tap <strong>Enter address manually</strong> instead.</p>
+<ul>
+<li><strong>A computer at home or at work:</strong> type its address with the port, for example <code>192.168.1.24:8001</code>. Leave the access token empty.</li>
+<li><strong>A cloud server:</strong> type its web address, without a port.</li>
+</ul>
+<p>Only a protected server or a cloud server asks for more. Then you sign in with GitHub, or you use an access token that your admin gives you.</p>
+</section>
+<section class="guide-section" id="problems">
+<h2>Common problems</h2>
+<h3>The Pair phone window says “Phones can't reach this Embodent yet”</h3>
+<p>Your Embodent accepts connections only from the computer itself. Click <strong>Allow phones on this network</strong> in the same window, or run <code>orcha pair --lan</code> in the project. Then scan the QR code.</p>
+<h3>The app cannot reach the computer</h3>
+<p>Check these points:</p>
+<ul>
+<li>The phone is online.</li>
+<li>The phone and the computer are on the same Wi-Fi. Some VPNs and company networks block traffic between a phone and a computer.</li>
+<li>The computer is awake, and Embodent is running on it.</li>
+<li>The address is correct. A cloud server needs no port.</li>
+<li>No firewall on the computer blocks the connection.</li>
+<li><strong>iPhone:</strong> Embodent has Local Network access. Turn it on in the iPhone Settings app under <strong>Privacy &amp; Security → Local Network</strong>.</li>
+</ul>
+<h3>The computer got a new network address</h3>
+<p>This can happen after a restart or on another Wi-Fi. Open <strong>Pair phone</strong> on the computer again, and scan the new QR code.</p>
+<h3>Cloud server: the access token changed, or your sign-in ended</h3>
+<p>Open <strong>Settings</strong> in the app. Update the access token, or sign in again with GitHub.</p>
+<h3>The camera does not open</h3>
+<p>Allow camera access for Embodent in your phone's settings. Or tap <strong>Enter address manually</strong> and type the address.</p>
+</section>
+<section class="guide-section" id="privacy">
+<h2>Privacy</h2>
+<p>Your tasks, messages and agent data travel between your phone and your own Embodent. They do not pass through our systems. Read the <a href={`${base}privacy`}>privacy policy</a> for the details.</p>
+</section>
+<section class="guide-section" id="contact">
+<h2>Contact</h2>
+<p>Quantal Labs publishes the Embodent mobile apps. Email us at <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>. Tell us which phone you use (iPhone or Android) and what you see on the screen.</p>
+<p>Do not put an access token or a password in the mail.</p>
+</section>
+</article>
+</div>
+</Base>

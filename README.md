@@ -10,6 +10,8 @@ on GitHub Pages at https://embodent.com.
 - `/usage`: workflows, task approvals, collaboration and review.
 - `/attribution`: source, licenses and the unchanged Orcha citation.
 - `/stats`: unlisted public Mac release download counts, not users or installations.
+- `/privacy`: privacy policy for the Embodent mobile apps.
+- `/support`: help and contact for the Embodent iPhone and Android apps.
 
 ## Develop and preview
 
