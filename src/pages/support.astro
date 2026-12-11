@@ -59,7 +59,11 @@ const toc = [
 <section class="guide-section" id="problems">
 <h2>Common problems</h2>
 <h3>The Pair phone window says “Phones can't reach this Embodent yet”</h3>
-<p>Your Embodent accepts connections only from the computer itself. Click <strong>Allow phones on this network</strong> in the same window, or run <code>orcha pair --lan</code> in the project. Then scan the QR code.</p>
+<p>The text under this title tells you the cause:</p>
+<ul>
+<li><strong>“This project only accepts connections from this computer”:</strong> click <strong>Allow phones on this network</strong> in the same window, or run <code>orcha pair --lan</code> in the project. Then scan the QR code.</li>
+<li><strong>“The portal only has a localhost address right now”:</strong> do the steps that the window shows. Connect the computer to the same Wi-Fi as the phone, run <code>orcha up</code> in the project, and allow Embodent through the computer's firewall. Then click <strong>Check again</strong>.</li>
+</ul>
 <h3>The app cannot reach the computer</h3>
 <p>Check these points:</p>
 <ul>
